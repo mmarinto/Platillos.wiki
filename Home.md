@@ -10,10 +10,10 @@
 
 ## Entity model
 
-* Platillo
-** Nom
-** Ingredients
-** Descripció
-** Temps preparació
-** Omnívora / Vegetariana / Vegana
-** Qui acostuma a preparar-la
+Platillo
+* Nom
+* Ingredients
+* Descripció
+* Temps preparació
+* Omnívora / Vegetariana / Vegana
+* Qui acostuma a preparar-la
